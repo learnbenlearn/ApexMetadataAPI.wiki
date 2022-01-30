@@ -1,6 +1,6 @@
 [CRUD-Based Calls](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_crud_based_calls_intro.htm)
 
-# Classes
+## Inner Classes
 
 * createMetadata_element
 * readMetadata_element, readMetadataResponse_element

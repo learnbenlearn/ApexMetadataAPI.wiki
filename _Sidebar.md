@@ -35,7 +35,9 @@
 
 * [CRUDBasedCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CRUDBasedCalls)
 * [FileBasedCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FileBasedCalls)
-
+* [Headers](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/Headers)
+* [ResultObjects](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ResultObjects)
+* [UtilityCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/UtilityCalls)
 </details>
 
 [Package Dependencies](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/Package-Dependencies)

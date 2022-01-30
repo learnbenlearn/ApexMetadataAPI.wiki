@@ -22,6 +22,7 @@
 * [MultiLanguageSupportTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/MultiLanguageSupportTypes)
 * [ObjectMappingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ObjectMappingTypes)
 * [PackageVersionType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PackageVersionType)
+* [PermissionSetTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PermissionSetTypes)
 * [PicklistValueType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PicklistValueType)
 * [ResourceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ResourceTypes)
 * [SecuritySettingsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SecuritySettingsTypes)

@@ -1,6 +1,8 @@
 ## Dependencies
 
 * [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
+* [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
+* [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
 
 ## Metadata Types
 

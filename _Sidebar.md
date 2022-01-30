@@ -1,5 +1,5 @@
 <details>
-    <summary><h1>Packages</h1></summary>
+    <summary>Packages</summary>
 
     <ul>
         <li>[AnalyticsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/AnalyticsTypes)</li>

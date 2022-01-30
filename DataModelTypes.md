@@ -1,3 +1,13 @@
+## Dependencies
+
+* [ActionOverrideType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ActionOverrideType)
+* [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
+* [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
+* [PicklistValueType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PicklistValueType)
+* [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
+
+## Metadata Types
+
 * [CustomMetadata](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_custommetadata.htm)
 	* CustomMetadataValue
 * [CustomObject](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customobject.htm)

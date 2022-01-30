@@ -18,10 +18,15 @@
 * [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
 * [IndustriesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/IndustriesTypes)
 * [InstalledPackageType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/InstalledPackageType)
+* [LightningBoltTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/LightningBoltTypes)
+* [MultiLanguageSupportTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/MultiLanguageSupportTypes)
 * [ObjectMappingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ObjectMappingTypes)
 * [PackageVersionType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PackageVersionType)
 * [PicklistValueType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PicklistValueType)
+* [ResourceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ResourceTypes)
+* [SecuritySettingsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SecuritySettingsTypes)
 * [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
+* [SharingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharingTypes)
 * [SurveyTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SurveyTypes)
 </details>
 

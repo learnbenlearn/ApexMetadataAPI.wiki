@@ -30,8 +30,12 @@
 * [SurveyTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SurveyTypes)
 </details>
 
-[CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
+<details>
+    <summary>[CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)</summary>
 
-[MetadataAPIWrapper Inner Classes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/MetadataAPIWrapper-Inner-Classes)
+* [CRUDBasedCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CRUDBasedCalls)
+* [FileBasedCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FileBasedCalls)
+
+</details>
 
 [Package Dependencies](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/Package-Dependencies)

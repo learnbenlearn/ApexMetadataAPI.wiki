@@ -24,6 +24,7 @@
 * [PackageVersionType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PackageVersionType)
 * [PermissionSetTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PermissionSetTypes)
 * [PicklistValueType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PicklistValueType)
+* [ProfileTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ProfileTypes)
 * [ResourceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ResourceTypes)
 * [SecuritySettingsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SecuritySettingsTypes)
 * [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)

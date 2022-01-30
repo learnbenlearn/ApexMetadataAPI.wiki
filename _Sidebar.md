@@ -31,7 +31,7 @@
 </details>
 
 <details>
-    <summary>[CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)</summary>
+    <summary><a href="https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage">CorePackage</a></summary>
 
 * [CRUDBasedCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CRUDBasedCalls)
 * [FileBasedCalls](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FileBasedCalls)

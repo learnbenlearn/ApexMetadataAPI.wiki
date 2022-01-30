@@ -12,6 +12,7 @@
 * [ContentAssetTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ContentAssetTypes)
 * [CustomPermissionTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CustomPermissionTypes)
 * [DataModelTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DataModelTypes)
+* [DataVisualizationTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DataVisualizationTypes)
 * [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
 * [InstalledPackageType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/InstalledPackageType)
 * [PackageVersionType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PackageVersionType)

@@ -3,7 +3,7 @@
 * [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
 * [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
 * [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
-* [SharingTypes](
+* [SharingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharingTypes)
 
 ## Metadata Types
 

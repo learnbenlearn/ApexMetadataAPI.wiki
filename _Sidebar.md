@@ -1,6 +1,7 @@
 <details>
     <summary>Packages</summary>
 
+* [ActionOverrideType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ActionOverrideType)
 * [AnalyticsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/AnalyticsTypes)
 * [ApexTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ApexTypes)
 * [AuthorizationTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/AuthorizationTypes)
@@ -11,6 +12,11 @@
 * [ContentAssetTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ContentAssetTypes)
 * [CustomPermissionTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CustomPermissionTypes)
 * [DataModelTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DataModelTypes)
+* [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
+* [InstalledPackageType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/InstalledPackageType)
+* [PackageVersionType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PackageVersionType)
+* [PicklistValueType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/PicklistValueType)
+* [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
 * [SurveyTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SurveyTypes)
 </details>
 

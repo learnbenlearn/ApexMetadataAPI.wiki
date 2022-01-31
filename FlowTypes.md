@@ -1,0 +1,76 @@
+## Dependencies
+
+* [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
+
+## Metadata Types
+
+* [Flow](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_visual_workflow.htm)
+	* FlowActionCall
+		* FlowActionCallInputParameter
+			* FlowElementReferenceOrValue
+		* FlowActionCallOutputParameter
+		* FlowConnector
+		* FlowDataTypeMapping
+	* FlowApexPluginCall
+		* FlowApexPluginCallInputParameter
+		* FlowApexPluginCallOutputParameter
+	* FlowAssignment
+		* FlowAssignmentItem
+	* FlowBaseElement
+	* FlowChoice
+		* FlowChoiceUserInput
+			* FlowInputValidationRule
+	* FlowCollectionProcessor
+	* FlowCondition
+	* FlowConstant
+	* FlowDecision
+		* FlowRule
+	* FlowDynamicChoiceSet
+		* FlowRecordFilter
+		* FlowOutputFieldAssignment
+	* FlowElement
+	* FlowFormula
+	* FlowInputFieldAssignment
+	* FlowLoop
+	* FlowMetadataValue
+	* FlowNode
+	* FlowOrchestratedStage
+	* FlowRecordCreate
+	* FlowRecordDelete
+	* FlowRecordLookup
+	* FlowRecordUpdate
+	* FlowScreen
+		* FlowScreenField
+		* FlowScreenFieldInputParameter
+		* FlowScreenFieldOutputParameter
+		* FlowScreenRule
+		* FlowVisibilityRule
+	* FlowStage
+	* FlowStageStep
+	* FlowStageStepAssignee
+	* FlowStart
+		* FlowSchedule
+	* FlowStep
+	* FlowSubflow
+		* FlowSubflowInputAssignment
+		* FlowSubflowOutputAssignment
+	* FlowTextTemplate
+	* FlowVariable
+	* FlowWait
+		* FlowWaitEvent
+			* FlowWaitEventInputParameter
+			* FlowWaitEventOutputParameter
+* [FlowCategory](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_flowcategory.htm)
+	* FlowCategoryItems
+* *FlowCollectionMapItem*
+* *FlowCollectionSortOption*
+* FlowDefinition
+* *FlowRecordRollback*
+* *FlowScheduledPath*
+* *FlowScreenRuleAction*
+* *FlowStageStepEntryActionInputParameter*
+* *FlowStageStepEntryActionOutputParameter*
+* *FlowStageStepExitActionInputParameter*
+* *FlowStageStepExitActionOutputParameter*
+* *FlowStageStepInputParameter*
+* *FlowStageStepOutputParameter*

@@ -13,6 +13,7 @@
 * [CustomPermissionTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CustomPermissionTypes)
 * [DataModelTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DataModelTypes)
 * [DataVisualizationTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DataVisualizationTypes)
+* [DeclarativeUserInterfaceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DeclarativeUserInterfaceTypes)
 * [DuplicateAndMatchingRulesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DuplicateAndMatchingRulesTypes)
 * [EmailTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/EmailTypes)
 * [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)

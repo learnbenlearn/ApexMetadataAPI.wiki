@@ -17,6 +17,7 @@
 * [DuplicateAndMatchingRulesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DuplicateAndMatchingRulesTypes)
 * [EmailTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/EmailTypes)
 * [ExperienceSiteTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ExperienceSiteTypes)
+* [ExternalServiceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ExternalServiceTypes)
 * [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
 * [FlowTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FlowTypes)
 * [IndustriesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/IndustriesTypes)

@@ -1,0 +1,97 @@
+## Dependencies
+
+* [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
+* [ObjectMappingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ObjectMappingTypes)
+
+## Metadata Types
+
+* [AccountSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_accountsettings.htm)
+* [ActionsSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_actionssettings.htm)
+* [ActivitiesSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_activitiessettings.htm)
+* [AddressSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_addresssettings.htm)
+	* CountriesAndStates
+	* Country
+	* State
+* [ApexSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_apexsettings.htm)
+* [AppExperienceSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_appexperiencesettings.htm)
+* *ArchiveSettings*
+* [BusinessHoursSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_businesshourssettings.htm)
+	* BusinessHoursEntry
+	* Holiday
+* [CampaignSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_campaignsettings.htm)
+* [CaseSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_casesettings.htm)
+	* EmailToCaseSettings
+		* EmailToCaseRoutingAddress
+	* FeedItemSettings
+	* WebToCaseSettings
+* [ChatterSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_chattersettings.htm)
+* [ChatterAnswersSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_chatteranswerssettings.htm)
+* [ChatterEmailsMDSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_chatteremailmdsettings.htm)
+* [CommunitiesSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_communitiessettings.htm)
+* [CompanySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_companyprofilesettings.htm)
+	* FiscalYearSettings
+* [ConnectedAppSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_connectedappsettings.htm)
+* [CurrencySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_currencysettings.htm)
+* [DeploymentSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_deploymentsettings.htm)
+* [DevHubSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_devhubsettings.htm)
+* [EncryptionKeySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_encryptionkeysettings.htm)
+* [EntitlementSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_entitlementsettings.htm)
+* [EventSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_eventsettings.htm)
+* [ExperienceBundleSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_experiencebundlesettings.htm)
+* [ExternalServicesSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_externalservicessettings.htm)
+* [FilesConnectSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_filesconnectsettings.htm)
+* [FileUploadAndDownloadSecuritySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_fileuploadanddownloadsecuritysettings.htm)
+	* FileTypeDispositionAssignmentBean
+* [FlowSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_flowsettings.htm)
+* *FormulaSettings*
+* *GoogleAppsSettings*
+* [IframeWhiteListUrlSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_iframewhitelisturlsettings.htm)
+	* IframeWhiteListUrl
+* [InvocableActionSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_invocableactionsettings.htm)
+* *IsvHammerSettings*
+* [LanguageSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_languagesettings.htm)
+* [LeadConfigSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_leadconfigsettings.htm)
+* [LeadConvertSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_leadconvertsettings.htm)
+* [LightningExperienceSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_lightningexperiencesettings.htm)
+* [MobileSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_mobilesettings.htm)
+	* DashboardMobileSettings
+* [MyDomainSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_mydomainsettings.htm)
+* [NameSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_namesettings.htm)
+* [NotificationsSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_notificationssettings.htm)
+* [NotificationTypeConfig](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_notificationtypeconfig.htm)
+	* NotificationTypeSettings
+		* AppSettings
+		* NotificationChannels
+* [ObjectLinkingSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_objectlinkingsettings.htm)
+* [OpportunitySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_opportunityssettings.htm)
+	* FindSimilarOppFilter
+* [OpportunityScoreSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_opportunityscoresettings.htm)
+* [OrderSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_ordersettings.htm)
+* [OrgSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_orgsettings.htm)
+* [PathAssistantSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_pathassistantsettings.htm)
+* [PicklistSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_picklistsettings.htm)
+* [PlatformEncryptionSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_platformencryptionsettings.htm)
+* *PortalsSettings*
+* [PrivacySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_privacysettings.htm)
+* [ProductSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_productsettings.htm)
+* *QuickTextSettings*
+* [RecordPageSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_recordpagesettings.htm)
+* [RealTimeEventSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_realtimeeventsettings.htm)
+	* RealTimeEvent
+* [SalesWorkQueueSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_salesworkqueuesettings.htm)
+* [SchemaSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_schemasettings.htm)
+* [SearchSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_searchsettings.htm)
+	* SearchSettingsByObject
+		* ObjectSearchSetting
+* [SharingSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sharingsettings.htm)
+* [SiteSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sitesettings.htm)
+* [SourceTrackingSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_sourcetrackingsettings.htm)
+* [StandardValue](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customvalue.htm)
+* [SurveySettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_surveysettings.htm)
+* *SystemNotificationSettings*
+* [TrialOrgSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_trialorgsettings.htm)
+* [TopicsForObjects](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_topicsforobjects.htm)
+* [UserEngagementSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_userengagementsettings.htm)
+* [UserInterfaceSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_userinterfacesettings.htm)
+* [UserManagementSettings](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_usermanagementsettings.htm)
+* *WebToXSettings*

@@ -16,6 +16,7 @@
 * [DeclarativeUserInterfaceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DeclarativeUserInterfaceTypes)
 * [DuplicateAndMatchingRulesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/DuplicateAndMatchingRulesTypes)
 * [EmailTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/EmailTypes)
+* [ExperienceSiteTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ExperienceSiteTypes)
 * [FilterItemType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FilterItemType)
 * [FlowTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FlowTypes)
 * [IndustriesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/IndustriesTypes)

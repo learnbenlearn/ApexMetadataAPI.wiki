@@ -1,0 +1,84 @@
+## Dependencies
+
+* [ActionOverrideType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ActionOverrideType)
+* [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage)
+
+## Metadata Types
+
+* AnimationRule
+* AppMenu
+* [AppMenuItem](https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_appmenuitem.htm)
+* [CustomApplication](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customapplication.htm)
+	* AppActionOverride
+	* AppBrand
+	* AppComponentList
+	* AppPreferences
+	* AppProfileActionOverride
+	* AppWorkspaceConfig
+		* WorkspaceMapping
+	* CustomShortcut
+	* DefaultShortcut
+	* KeyboardShortcuts
+	* ListPlacement
+	* TabLimitConfig
+* CustomApplicationComponent
+* [CustomFeedFilter](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customfeedfilter.htm)
+	* FeedFilterCriterion
+* [CustomHelpMenuSection](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_customhelpmenusection.htm)
+	* CustomHelpMenuItem
+* CustomNotificationType
+* CustomPageWebLink
+* CustomTab
+* [FlexiPage](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_flexipage.htm)
+	* FlexiPageEvent
+		* FlexiPageEventSourceProperty
+		* FlexiPageEventTarget
+			* FlexiPageEventPropertyMapping
+			* FlexiPageEventTargetProperty
+	* FlexiPageRegion
+		* ComponentInstance
+			* ComponentInstanceProperty
+				* ComponentInstancePropertyList
+					* ComponentInstancePropertyListItem
+		* ItemInstance
+			* FieldInstance
+				* FieldInstanceProperty
+			* UiFormulaRule
+				* UiFormulaCriterion
+	* FlexiPageTemplateInstance
+	* PlatformActionList
+		* PlatformActionListItem
+* HomePageComponent
+* HomePageLayout
+* [Layout](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_layouts.htm)
+	* CustomConsoleComponents
+		* PrimaryTabComponents
+			* Container
+				* SidebarComponent
+					* RelatedList
+		* SubtabComponents
+	* FeedLayout
+		* FeedLayoutComponent
+		* FeedLayoutFilter
+	* LayoutSection
+		* LayoutColumn
+			* LayoutItem
+				* AnalyticsCloudComponentLayoutItem
+				* ReportChartComponentLayoutItem
+	* MiniLayout
+	* QuickActionList
+		* QuickActionListItem
+	* RelatedContent
+		* RelatedContentItem
+	* RelatedListItem
+	* SummaryLayout
+		* SummaryLayoutItem
+* LightningExperienceTheme
+* [PathAssistant](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_pathassistant.htm)
+	* PathAssistantStep
+* [QuickAction](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_quickaction.htm)
+	* FieldOverride
+	* QuickActionLayout
+		* QuickActionLayoutColumn
+			* QuickActionLayoutItem
+* *QuickActionSendEmailOptions*

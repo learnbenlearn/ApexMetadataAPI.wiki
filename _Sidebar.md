@@ -32,11 +32,13 @@
 * [ProfileTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ProfileTypes)
 * [ProgrammaticUserInterfaceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ProgrammaticUserInterfaceTypes)
 * [ResourceTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ResourceTypes)
+* [SalesAndServiceCloudTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SalesAndServiceCloudTypes)
 * [SecuritySettingsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SecuritySettingsTypes)
 * [SettingsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SettingsTypes)
 * [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
 * [SharingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharingTypes)
 * [SurveyTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SurveyTypes)
+* [UserTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/UserTypes)
 </details>
 
 <details>

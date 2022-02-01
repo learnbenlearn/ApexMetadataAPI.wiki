@@ -1,6 +1,27 @@
 ApexMetadataAPI is an unopinionated, packaged, Apex wrapper for the Salesforce Metadata API. It allows the creation and modification of metadata in the same org directly from Apex code.
 
-## This Wiki
+## ApexMetadataAPI
+
+The Apex wrapper is split into a [CorePackage](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/CorePackage) containing functionality for invoking calls through the Metadata API and 39 other unlocked packages grouped by related metadata types.
+
+A diagram of package dependencies can be found [here](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/Package-Dependencies).
+
+The wiki pages for the unlocked packages adhere to the following format
+
+```
+Dependencies
+
+* CorePackage
+
+MetadataTypes
+
+* List of types
+```
+
+Information on specific metadata types can be found from the [Metadata API Developer Guide](
+https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_types_list.htm). If a particular metadata type is a subtype that doesn't have it's own page on the developer guide, it is listed in this wiki under its parent type and a link to the page for the parent type is provided. Italics indicate that a particular metadata type has no publicly available documentation.
+
+The Metadata API Developer Guide links and metadata types in the unlocked packages are current as of API version **54.0 (Spring '22 Release)**.
 
 ## Deployment Instructions
 

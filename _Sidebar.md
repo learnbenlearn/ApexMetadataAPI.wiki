@@ -1,3 +1,5 @@
+![Maintenance](https://img.shields.io/maintenance/yes/2022?style=plastic)
+
 [Home](https://github.com/learnbenlearn/ApexMetadataAPI/wiki)
 
 <details>

@@ -22,6 +22,7 @@
 * [FlowTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/FlowTypes)
 * [IndustriesTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/IndustriesTypes)
 * [InstalledPackageType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/InstalledPackageType)
+* [KnowledgeSettingsTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/KnowledgeSettingsTypes)
 * [LightningBoltTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/LightningBoltTypes)
 * [MultiLanguageSupportTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/MultiLanguageSupportTypes)
 * [ObjectMappingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/ObjectMappingTypes)

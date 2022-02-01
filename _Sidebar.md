@@ -38,6 +38,7 @@
 * [SharedToType](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharedToType)
 * [SharingTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SharingTypes)
 * [SurveyTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/SurveyTypes)
+* [TransactionSecurityTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/TransactionSecurityTypes)
 * [UserTypes](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/UserTypes)
 </details>
 

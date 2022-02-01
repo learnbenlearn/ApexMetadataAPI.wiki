@@ -55,3 +55,5 @@
 </details>
 
 [Package Dependencies](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/Package-Dependencies)
+
+[Package Versions and Ids](https://github.com/learnbenlearn/ApexMetadataAPI/wiki/Package-Versions-and-Ids)

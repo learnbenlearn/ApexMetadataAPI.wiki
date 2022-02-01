@@ -21,8 +21,8 @@ public with sharing class MetadataUtility {
         // add necessary/desired headers
         Headers.SessionHeader_element sessionHeader = new Headers.SessionHeader_element();
 
-        // because the endpoint is associated with the same org, authentication is straightforward - just grab the current session Id from the UserInfo 
-        // class
+        // because the endpoint is associated with the same org, authentication is straightforward
+        // just grab the current session Id from the UserInfo class
         sessionHeader.sessionId = UserInfo.getSessionId();
         metadataWrapper.SessionHeader = sessionHeader;
 

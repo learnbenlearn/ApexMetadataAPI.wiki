@@ -1,4 +1,6 @@
-ApexMetadataAPI is an unopinionated, packaged, native Apex wrapper for the Salesforce Metadata API. It allows the creation and modification of metadata in the same org directly from Apex code.
+ApexMetadataAPI is an unopinionated, packaged, native Apex wrapper for the Salesforce Metadata API. It allows the creation and modification of metadata in the same org directly from Apex code and - unlike the [Apex Metadata namespace](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_namespace_Metadata.htm) - supports the vast majority of metadata types.
+
+[h/t for inspiration](https://github.com/financialforcedev/apex-mdapi)
 
 ## ApexMetadataAPI
 

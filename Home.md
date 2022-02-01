@@ -23,6 +23,8 @@ https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_ty
 
 The Metadata API Developer Guide links and metadata types in the unlocked packages are current as of API version **54.0 (Spring '22 Release)**.
 
+All unlocked package versions are beta because writing tests for WSDL2Apex generated code sounds.... gross.
+
 ## Deployment Instructions
 
 1. Create a Remote Site Setting in your org with your org's domain as the Remote Site URL.
